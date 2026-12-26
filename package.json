@@ -1,0 +1,28 @@
+{
+  "name": "bisik-academic-engine",
+  "version": "1.0.0",
+  "description": "Zero-dependency local-first academic retrieval, offline BM25F rescue, PDF coordinate table reconstruction, DOCX chart XML parsing, and live caption carryover isolation from Bisik.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/engine.test.mjs",
+    "benchmark": "node benchmark/run-academic-benchmark.mjs"
+  },
+  "keywords": [
+    "edtech",
+    "local-first",
+    "bm25f",
+    "pdf-table-extraction",
+    "ooxml-charts",
+    "academic-integrity",
+    "constructed-2026"
+  ],
+  "author": "Andi Ryaas Saputra Effendy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/renxlice/bisik-academic-engine.git"
+  }
+}
